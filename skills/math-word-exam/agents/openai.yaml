@@ -1,0 +1,4 @@
+interface:
+  display_name: "Math Word Exam"
+  short_description: "Create Word math exams with OMML equations, export scripts, and runtime-aware verification"
+  default_prompt: "Use this skill to create DOCX mathematics exam papers and answer sheets. First shape the paper data, then run the bundled export script to produce separate question and answer DOCX files, and verify the result with the bundled inspection script before delivery. Prefer Word-native equations (OMML) for all advanced formulas, and let the bundled runtime resolver adapt LibreOffice discovery automatically."

@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.sqlite
+*.sqlite-*
+__pycache__/
+.venv/
+node_modules/
+**/_backup/
+**/backup/
+**/bin/
+**/obj/

@@ -1,0 +1,7 @@
+interface:
+  display_name: "NX 工作台"
+  short_description: "统一处理 NX Open CLI、组件读取和 STEP/JT 转换。"
+  default_prompt: "Use $nx-open-cli to check the local Siemens NX environment, inspect or move components in a PRT assembly, read component pose data, or convert STEP/PRT files into JT for Process Simulate."
+
+policy:
+  allow_implicit_invocation: true

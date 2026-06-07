@@ -1,0 +1,4 @@
+interface:
+  display_name: "LaTeX Render Safe"
+  short_description: "Format math output as sentence plus display blocks for reliable KaTeX/Markdown rendering"
+  default_prompt: "Use this skill whenever you write math-heavy answers. Prefer sentence-plus-display-block output: write a short natural-language sentence first, then place the formula in its own $$...$$ block. Avoid inline math unless it is unavoidable, do not leave LaTeX fragments bare in prose, and do not rely on \\(...\\) or \\[...\\]."

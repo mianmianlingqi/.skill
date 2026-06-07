@@ -1,0 +1,4 @@
+interface:
+  display_name: "PowerShell UTF-8 Terminal"
+  short_description: "让 Codex 在 Windows PowerShell 中稳定处理中文路径、中文文件和中文输出。"
+  default_prompt: "使用 PowerShell UTF-8 Terminal 规则执行终端命令，避免中文乱码。"

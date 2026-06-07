@@ -1,0 +1,4 @@
+interface:
+  display_name: "B站学习检索"
+  short_description: "面向中文技术主题的 B 站教程搜索与学习清单整理助手"
+  default_prompt: "Use $bilibili-study-research to search B站 for my topic and curate a structured learning video list."

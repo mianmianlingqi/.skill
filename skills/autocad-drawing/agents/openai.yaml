@@ -1,0 +1,4 @@
+interface:
+  display_name: "AutoCAD Drawing"
+  short_description: "PowerShell COM drawing for AutoCAD."
+  default_prompt: "Use this skill to draw directly in AutoCAD through the local PowerShell COM CLI backend."

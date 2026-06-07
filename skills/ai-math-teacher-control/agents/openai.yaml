@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI 数学老师控制"
+  short_description: "控制本机 AI 数学老师进行出题、建卷与导出"
+  default_prompt: "Use $ai-math-teacher-control to control the local AI Math Teacher app for problem generation, paper creation, and Word export."
+
+policy:
+  allow_implicit_invocation: true

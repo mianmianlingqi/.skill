@@ -1,0 +1,4 @@
+interface:
+  display_name: "Process Simulate 控制"
+  short_description: "读取并辅助操作 Siemens Process Simulate 窗口、工程与基础 UI 状态。"
+  default_prompt: "帮我连接当前打开的 Process Simulate，获取工程信息并执行安全的自动化操作。"
