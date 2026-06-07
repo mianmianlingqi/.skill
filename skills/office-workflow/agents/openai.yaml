@@ -1,0 +1,3 @@
+display_name: Office Workflow
+short_description: Create and verify polished PPTX, XLSX, and DOCX deliverables.
+default_prompt: Use the Office workflow to create, edit, verify, and deliver high-quality PowerPoint presentations, Excel workbooks, and Word documents.
